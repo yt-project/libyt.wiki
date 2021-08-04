@@ -1,3 +1,6 @@
+### Links
+https://hackmd.io/@Viukb0eMS-aeoZQudVyJ2w/Sy342Cp6O
+
 * [[ Python 3 | Milestones:-Python 3 ]]
 * [[ Parallelization | Milestones:-Parallelization ]]
 * [[ Derived Fields | Milestones:-Derived Fields ]]
