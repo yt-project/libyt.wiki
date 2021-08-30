@@ -25,5 +25,10 @@
 ### Discussion
 - [yt Slack channel #libyt](https://yt-project.slack.com/archives/C2SKTD2QL)
 
-### [[ References | References ]]
+### Reference
+- Embedded Python
+  - Python 3
+    - [Doc](https://docs.python.org/3.8/extending/embedding.html)
+    - [API](https://docs.python.org/3.8/c-api/index.html#c-api-index)
+- Embedded Python support in Enzo: [manual](https://enzo.readthedocs.io/en/enzo-2.6/supplementary_info/EmbeddedPython.html)
 
