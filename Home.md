@@ -13,7 +13,9 @@
 - Example Codes with `libyt` implemented:
   - [GAMER](https://github.com/cindytsai/gamer/tree/libyt)
 
-### [[ Milestones | Milestones ]]
+### Milestones
+- How `libyt` is built: [`libyt` Milestones](https://hackmd.io/@Viukb0eMS-aeoZQudVyJ2w/ryCYwu0xF)
+- A Brief and Overview Slide: [`libyt` - An Overview and Summary](https://docs.google.com/presentation/d/1MBixC0hkoWIHqINUbb8xBHqrJcDZkfX8Bu0DXiyayAg/edit?usp=sharing)
 
 ### [ To-Do ](https://github.com/calab-ntu/libyt/projects/1)
 
