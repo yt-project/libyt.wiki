@@ -1,5 +1,0 @@
-- `libyt`
-  - [Project repo](https://github.com/calab-ntu/libyt)
-  - [Shin-Rong's fork](https://github.com/cindytsai/libyt/tree/master)
-- [yt](https://github.com/cindytsai/yt/tree/libyt)
-- [GAMER](https://github.com/cindytsai/gamer/tree/libyt)
