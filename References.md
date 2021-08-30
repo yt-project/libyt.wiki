@@ -1,8 +1,0 @@
-- Embedded Python
-  - Python 2
-    - [Doc](https://docs.python.org/2/extending/embedding.html)
-    - [API](https://docs.python.org/2/c-api/index.html)
-  - Python 3
-    - [Doc](https://docs.python.org/3.8/extending/embedding.html)
-    - [API](https://docs.python.org/3.8/c-api/index.html#c-api-index)
-- Embedded Python support in Enzo: [manual](https://enzo.readthedocs.io/en/enzo-2.6/supplementary_info/EmbeddedPython.html)
